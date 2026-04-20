@@ -1,0 +1,20 @@
+  352  git push -u origin main
+  353  cd OneDrive/
+  354  cd desktop
+  355  mkdir proyecto_comandos
+  356  cd proyecto_comandos
+  357  mkdir documentos imagenes scripts
+  358  cd documentos
+  359  touch notas.txt
+  360  echo "Linea 1" > notas.txt
+  361  echo "Linea 2" >> notas.txt
+  362  echo "Linea 3" >> notas.txt
+  363  cp notas.txt ../scripts/backup_notas.txt
+  364  mv ../scripts/backup_notas.txt ../imagenes/
+  365  touch resumen.txt
+  366  cat notas.txt > resumen.txt
+  367  echo "Nueva linea de texto agregada" >> resumen.txt
+  368  rm ../imagenes/backup_notas.txt
+  369  rmdir ../imagenes
+  370  history > tarea-s1-joel-benavides.txt
+  371  history | tail -n 20 > tarea-s1-joel-benavides.txt
